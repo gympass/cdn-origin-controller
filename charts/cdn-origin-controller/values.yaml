@@ -14,6 +14,11 @@ fullnameOverride: ""
 extraArgs:
   #- --leader-elect
 
+# Annotations on the Deployment metadata, for tools that read them.
+# For annotations on the pod template, use deployment.annotations.
+# example.com/key: value
+deploymentAnnotations: {}
+
 deployment:
   annotations: {}
 
